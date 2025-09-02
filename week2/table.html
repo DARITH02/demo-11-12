@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      body {
+        background: #f4f8fb;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      table {
+        width: 700px;
+        border-collapse: collapse;
+        margin: 40px auto 0 auto;
+        background: #fff;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+      }
+      table,
+      th,
+      td {
+        border-width: 3px;
+        border-style: solid;
+        border-color: #0074d9;
+      }
+      th,
+      td {
+        padding: 16px 12px;
+      }
+      td {
+        text-align: end;
+        color: goldenrod;
+        font-size: 1.1em;
+      }
+      th {
+        color: #e74c3c;
+        background: #eaf6fb;
+        font-size: 1.15em;
+        letter-spacing: 1px;
+      }
+      tr:nth-child(even) td {
+        background: #f9fbfd;
+      }
+      tr:hover td {
+        background: #e3f2fd;
+        transition: background 0.2s;
+      }
+      /* Login Form Styles */
+      .login-form {
+        width: 320px;
+        margin: 40px auto;
+        border: 2px solid #0074d9;
+        padding: 28px 24px 20px 24px;
+        border-radius: 10px;
+        background: #fff;
+        box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+      }
+      .login-form h2 {
+        text-align: center;
+        color: #0074d9;
+        margin-bottom: 20px;
+      }
+      .login-form label {
+        font-weight: 500;
+        color: #333;
+      }
+      .login-form input[type="text"],
+      .login-form input[type="password"] {
+        width: 100%;
+        padding: 10px;
+        margin-top: 6px;
+        margin-bottom: 18px;
+        border: 1.5px solid #b0c4de;
+        border-radius: 5px;
+        font-size: 1em;
+        box-sizing: border-box;
+      }
+      .login-form button {
+        width: 100%;
+        padding: 12px;
+        background: #0074d9;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        font-size: 1.1em;
+        font-weight: bold;
+        cursor: pointer;
+        transition: background 0.2s;
+      }
+      .login-form button:hover {
+        background: #005fa3;
+      }
+    </style>
+  </head>
+  <body>
+    <table>
+      <tr>
+        <th>ល.រ</th>
+        <th>ឈ្មេាះ</th>
+        <th>ភេទ</th>
+      </tr>
+      <tr>
+        <td>00-1</td>
+        <td>សុខ ដារា</td>
+        <td>ប្រុស</td>
+      </tr>
+      <tr>
+        <td>00-2</td>
+        <td>កញ្ញា</td>
+        <td>ស្រី</td>
+      </tr>
+    </table>
+
+    <!-- Login Form -->
+    <form class="login-form">
+      <h2>Login</h2>
+      <label for="username">Username:</label>
+      <input type="text" id="username" name="username" required />
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required />
+
+      <button type="submit">Login</button>
+    </form>
+  </body>
+</html>
